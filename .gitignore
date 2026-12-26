@@ -15,7 +15,7 @@ Desktop.ini
 
 # Fichiers temporaires et journaux
 *.log
-*.tm
+*.tmp
 
 # Dépendances PHP si Composer est utiliser
 /vendor/
