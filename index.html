@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="Espace de connexion et d'inscription de la Cafétéria du CHCL" />
+		<link rel="icon" href="assets/images/favicon.jpeg" sizes="any" />
+		<title>Cafétéria CHCL</title>
+		<link rel="stylesheet" href="assets/css/style.css" />
+	</head>
+
+	<body>
+		<main class="auth-container">
+			<section class="auth-presentation">
+				<a href="/" class="brand">
+					<img src="assets/images/chcl-logo.jpeg" alt="logo du chcl" class="logo" />
+					<p class="brand-name">Cafétéria <br />du CHCL</p>
+				</a>
+				<div class="presentation-content">
+					<h1>Le plaisir de bien manger, <span>à chaque instant.</span></h1>
+					<p class="presentation-text">
+						Découvrez un espace simple et pratique pour accéder aux services de la Cafétéria du CHCL.
+					</p>
+				</div>
+				<div class="presentation-footer">
+					<p>Université d'État d'Haïti</p>
+					<p>Campus Henry Christophe de Limonade</p>
+				</div>
+			</section>
+			<section class="auth-form-section">
+				<div class="auth-card">
+					<div class="auth-heading">
+						<h2 id="form-title">Heureux de vous revoir !</h2>
+						<p id="form-description">Connectez-vous pour accéder à votre espace.</p>
+					</div>
+					<div class="auth-tabs">
+						<button type="button" class="auth-tab active" id="login-tab">Connexion</button>
+						<button type="button" class="auth-tab" id="register-tab">Inscription</button>
+					</div>
+
+					<form id="login-form" class="auth-form">
+						<div class="form-group">
+							<label for="login-email">Adresse e-mail</label>
+							<input
+								type="email"
+								id="login-email"
+								name="email"
+								placeholder="cafeteria.chcl@gmail.com"
+								autocomplete="email"
+								required
+							/>
+						</div>
+						<div class="form-group">
+							<label for="login-password">Mot de passe</label>
+							<input
+								type="password"
+								id="login-password"
+								name="password"
+								placeholder="Votre mot de passe"
+								required
+							/>
+						</div>
+						<button type="submit" class="submit-button">Se connecter</button>
+					</form>
+
+					<form id="register-form" class="auth-form" hidden>
+						<div class="form-group">
+							<label for="register-name">Nom complet</label>
+							<input
+								type="text"
+								id="register-name"
+								name="name"
+								placeholder="Votre nom complet (prenom nom)"
+								autocomplete="name"
+								required
+							/>
+						</div>
+						<div class="form-group">
+							<label for="register-email">Adresse e-mail</label>
+							<input
+								type="email"
+								id="register-email"
+								name="email"
+								placeholder="cafeteria.chcl@email.com"
+								autocomplete="email"
+								required
+							/>
+						</div>
+						<div class="form-group">
+							<label for="register-password">Mot de passe</label>
+							<input
+								type="password"
+								id="register-password"
+								name="password"
+								placeholder="Créer un mot de passe"
+								autocomplete="new-password"
+								required
+							/>
+						</div>
+						<div class="form-group">
+							<label for="confirm-password">Confirmer le mot de passe</label>
+							<input
+								type="password"
+								id="confirm-password"
+								name="confirm_password"
+								placeholder="Confirmer votre mot de passe"
+								autocomplete="new-password"
+								required
+							/>
+						</div>
+						<button type="submit" class="submit-button">Créer mon compte</button>
+					</form>
+					<p class="auth-switch-text" id="auth-switch-text">
+						Vous n'avez pas encore de compte ?
+						<button type="button" id="switch-to-register">S'inscrire</button>
+					</p>
+					<p class="auth-copyright">&copy; 2026 Cafétéria CHCL. Tous droits réservés.</p>
+				</div>
+			</section>
+		</main>
+		<script src="/assets/js/main.js"></script>
+	</body>
+</html>
